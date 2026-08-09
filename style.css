@@ -1,0 +1,17 @@
+.title{
+    text-align: center;
+}
+
+.Ryan_image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Ryan_image img {
+    height: 500px;
+}
+
+body {
+    background-color: aqua;
+}
